@@ -1,0 +1,5 @@
+This Stability AI Model is licensed under the Stability AI Community License, Copyright ©  Stability AI Ltd. All Rights Reserved
+Powered by Stability AI
+The Pix2Pix-Turbo translation model uses SD-Turbo with sketch conditioning and VAE skip connections. FlatVector uses the OpenVINO export published by rippertnt without changes to its stored graph or weights.
+https://huggingface.co/rippertnt/pix2pix-turbo-ov/tree/8604d7fd26f3e1ab0bde7c13711d5127f2d8c9f8
+https://github.com/GaParmar/img2img-turbo

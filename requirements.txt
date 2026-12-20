@@ -1,0 +1,9 @@
+PySide6-Essentials==6.8.3
+numpy==2.2.6
+pillow==13.0.0
+vtracer==0.6.11
+resvg-py==0.5.0
+opencv-python-headless==4.12.0.88
+onnxruntime-directml==1.24.4; sys_platform == "win32"
+onnxruntime==1.32.0; sys_platform != "win32"
+openvino==2025.3.0
