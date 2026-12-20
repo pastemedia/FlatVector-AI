@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+wheels/
+stage/
+*.exe
+*.zip
+*.nsh
+turbo/*.bin
